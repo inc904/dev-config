@@ -1,0 +1,16 @@
+# 文件路径: %USERPROFILE%\.wslconfig
+
+[wsl2]
+# 核心性能分配
+processors=8
+memory=8GB
+# 镜像模式：让局域网 IP 直通的关键
+networkingMode=mirrored
+
+[experimental]
+# 自动回收：保持系统不卡顿
+autoMemoryReclaim=gradual
+sparseVhd=true
+# 本地回环与代理自动同步
+hostAddressLoopback=true
+autoProxy=true
